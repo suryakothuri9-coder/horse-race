@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UK Racing Predictor</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div class="brand">
+            <h1>Racing<span style="color:white">Intel</span></h1>
+        </div>
+        <div class="actions">
+            <!-- Future: User settings or login -->
+        </div>
+    </header>
+
+    <main>
+        <!-- VIEW 1: MEETING LIST -->
+        <div id="meetingView">
+            <div class="controls-row">
+                <div class="date-tabs">
+                    <button class="date-tab active">Today</button>
+                    <button class="date-tab">Tomorrow</button>
+                </div>
+                <div class="filter-tabs">
+                    <button id="filterHorse" class="filter-tab active">Horses</button>
+                    <button id="filterDog" class="filter-tab active">Greyhounds</button>
+                </div>
+            </div>
+
+            <div class="action-bar">
+                <button id="refreshBtn" class="icon-btn">↻ Refresh</button>
+            </div>
+
+            <div id="meetingsContainer" class="meeting-list">
+                <div class="loading">Loading meetings...</div>
+            </div>
+        </div>
+
+        <!-- VIEW 2: RACE CARD (Legacy - Removed, using Accordion now) -->
+        <div id="raceView" class="hidden"></div>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
